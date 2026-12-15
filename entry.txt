@@ -1,0 +1,5 @@
+FACE LOCK — Mara Voss, 34: oval face, wide-set green eyes, straight dark brows, scar through left brow, narrow nose, full lower lip, warm olive skin, black bob, blunt fringe, one gold hoop, left ear only.
+STYLE+LIGHT LOCK: matte gouache editorial; teal/ochre/cream/ink only; paper grain; soft window key camera-left 45°, warm rim, low contrast; never photorealistic.
+TEMPLATE: "Mara Voss [face lock verbatim], [scene/action], [close|medium|wide], gouache editorial, teal-ochre-cream-ink, grain, window key left, warm rim --neg: different face, long hair, second earring, photo, text". Same seed family + face reference every render; never edit the locks.
+SCENES: 1) Close: Mara sipping espresso by a rain-streaked window. 2) Medium: Mara fixing a bicycle, sleeves rolled. 3) Wide: Mara on a rooftop at dusk, city behind.
+CHECKLIST: scar left brow? bob+fringe same? one hoop? wide eye spacing? four colours only? light from left? grain visible? Any no: re-roll, raise face-reference weight.
